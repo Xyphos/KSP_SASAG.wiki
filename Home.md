@@ -1,6 +1,6 @@
 How to use: 
 1) Download and Install [Kerbal Space Program](https://kerbalspaceprogram.com) if you haven't already done so.
-You can also [buy it on Steam](http://store.steampowered.com/app/220200/Kerbal_Space_Program/)
+ You can also [buy it on Steam](http://store.steampowered.com/app/220200/Kerbal_Space_Program/)
 
 2) [Download SASAG.zip](https://github.com/Xyphos/KSP_SASAG/raw/master/SASAG.zip)
 
