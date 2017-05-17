@@ -1,5 +1,5 @@
 How to use: 
-1) Install [Kerbal Space Program](https://kerbalspaceprogram.com)
+1) Download and Install [Kerbal Space Program](https://kerbalspaceprogram.com) if you haven't already done so.
 2) [Download SASAG.zip](https://github.com/Xyphos/KSP_SASAG/raw/master/SASAG.zip)
 3) Unzip SASAG.zip into your PC's Kerbal Space Program folder, preserving the directory structure
 4) Start Kerbal Space Program
